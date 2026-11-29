@@ -71,7 +71,7 @@
         <slf4j.version>2.0.20</slf4j.version>
 
         <!-- Benchmarks only (joblatch-benchmarks, never published) -->
-        <db-scheduler.version>17.0.0</db-scheduler.version>
+        <db-scheduler.version>17.2.0</db-scheduler.version>
 
         <!-- Test dependencies -->
         <junit.version>6.1.3</junit.version>
