@@ -1,6 +1,7 @@
 # JobLatch
 
 [![Build](https://github.com/Math3wsl3vi/joblatch/actions/workflows/build.yml/badge.svg?branch=prod)](https://github.com/Math3wsl3vi/joblatch/actions/workflows/build.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.math3wsl3vi/joblatch-core.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.math3wsl3vi/joblatch-core)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 Background jobs for Java that commit in the same transaction as your data. PostgreSQL only: no
