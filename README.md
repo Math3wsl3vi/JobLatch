@@ -107,6 +107,7 @@ dead-letter state and shows the idempotency guard skipping a redelivery.
 | [Security](docs/security.md) | set up least-privilege database roles and handle sensitive data |
 | [Benchmarks](docs/benchmarks.md) | see measured performance against db-scheduler, and its limits |
 | [Releasing](docs/release.md) | publish to Maven Central; versioning policy |
+| [Contributing](CONTRIBUTING.md) | build, test and propose changes |
 | [Changelog](CHANGELOG.md) | see what changed |
 
 ## Performance, in one paragraph
