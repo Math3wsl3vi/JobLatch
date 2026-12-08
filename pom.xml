@@ -66,7 +66,7 @@
         <project.build.outputTimestamp>2026-11-23T09:56:35Z</project.build.outputTimestamp>
 
         <!-- Runtime dependencies -->
-        <postgresql.version>42.7.14</postgresql.version>
+        <postgresql.version>42.7.15</postgresql.version>
         <hikaricp.version>7.1.0</hikaricp.version>
         <slf4j.version>2.0.20</slf4j.version>
 
